@@ -1,0 +1,265 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+body {
+  background-image: url("img/backgrond.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  /*background: #0A0B1A;*/
+  color: #ffffff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+}
+.logo,
+.logo a {
+  font-size: 24px;
+  font-weight: bold;
+  color: #e5e5e5;
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #e5e5e5;
+  text-decoration: none;
+  font-size: 1rem;
+}
+a {
+  text-decoration: none;
+  color: #7a5cff;
+}
+a:hover {
+  color: #4c0081;
+  transition: color 0.3s;
+}
+
+#menu-principal {
+  font-size: 3%;
+  display: flex;
+  justify-content: center;
+  align-content: flex-end;
+  height: 30px;
+  margin: 15px;
+  padding: 10 20px;
+}
+#menu-principal,
+h2 {
+  color: #00bfff;
+  font-size: 30px;
+  font-weight: bold;
+  margin-right: 60px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  padding: 20px 30px;
+}
+.hero h1 {
+  color: #00bfff;
+  font-family: popins;
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+.hero h2 {
+  color: #e5e5e5;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.hero p {
+  color: #a9a9a9;
+  font-weight: 10px;
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #1A1B2D;
+  color: #ffffff;
+  border-radius: 18px;
+  font-size: 18px;
+  font-weight: bold;
+}
+.btn:hover {
+  color: #ffffff;
+  background-color: #4c0081;
+  transition: background-color 0.3s;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px 40px;
+}
+
+.intro,
+p {
+  color: #fff;
+  font-size: 22px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  padding: 8px 10px;
+}
+
+.event-info {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "poppins";
+  font-size: 1rem;
+  color: #e5e5e5;
+}
+
+.info-item i {
+  color: #00bfff; /* Azul Neon */
+  font-size: 1.2rem;
+}
+
+.palestra {
+  padding: 30px 40px;
+  color: #fff;
+  font-size: 40px;
+  margin-bottom: 30px;
+  text-align: end;
+}
+
+.speakers-container {
+  display: flex; /* Coloca os cards lado a lado */
+  justify-content: space-evenly; /* Centraliza horizontalmente */
+  gap: 30px; /* Espaço entre os cards */
+  flex-wrap: wrap; /* Faz quebrar linha se não couber na tela */
+  margin-top: 20px;
+}
+
+.speaker-card {
+  background-color: #1a1b2d; /* Cor de fundo do card */
+  border-radius: 18px; /* Bordas arredondadas */
+  padding: 20px;
+  text-align: center;
+  width: 250px; /* Largura fixa do card */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Sombra leve */
+  transition: transform 0.3s;
+  text-transform: uppercase;
+  
+}
+
+.speaker-card:hover {
+  transform: translateY(-5px); /* Efeito hover */
+}
+
+.speaker-card img {
+  width: 100%; /* Ocupa toda a largura do card */
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.speaker-card h3 {
+  color: #00bfff;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.speaker-card p {
+  color: #fff;
+  font-size: 1rem;
+}
+
+.agenda {
+
+  padding: 40px 20px;
+  text-align: start;
+}
+
+.agenda h2 {
+  color: #fff;
+  font-size: 40px;
+  margin-bottom: 30px;
+  
+}
+
+.agenda-container {
+  display: flex;
+  justify-content: center; /* centraliza os cards */
+  gap: 60px; /* espaço entre os cards */
+  flex-wrap: wrap; /* quebra em linha quando não couber */
+}
+
+.agenda-card {
+  background-color: #1A1B2D;
+  border-radius: 18px;
+  padding: 20px;
+  width: 250px; /* largura fixa do card */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+  text-align: center;
+  text-transform: uppercase;
+}
+.agenda-card:hover {
+  transform: translateY(-5px);
+}
+
+.agenda-card , h3 {
+  color: #00bfff;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.agenda-card p {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-bottom: 7px;
+  border-radius: 8px;
+}
+
+.call-to-action{
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+.call-to-action h2 {
+    color: #fff;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.call-to-action p {
+    color: #a9a9a9;
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+.call-to-action .btn {
+    padding: 15px 30px;
+    background-color: #1A1B2D;
+    color: #ffffff;
+    border-radius: 18px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.call-to-action .btn:hover {
+    background-color: #4c0081;
+    color: #ffffff;
+    transition: background-color 0.3s;
+}
